@@ -47,26 +47,26 @@ The repository is designed to make the mathematical assumptions, computational p
 
 Longitudinal studies in psychology and computational linguistics increasingly represent dated narratives as vectors in an embedding space.
 
-Let \(Y_{pi}\) denote the narrative produced by participant \(p\) at observation \(i\). A contextual language encoder maps each narrative into a representation:
+Let $Y_{pi}$ denote the narrative produced by participant $p$ at observation $i$. A contextual language encoder maps each narrative into a representation:
 
-\[
+$$
 Z_{pi}=f(Y_{pi})\in\mathbb{R}^{d}.
-\]
+$$
 
 When normalized, the representation may also be considered on the unit hypersphere:
 
-\[
+$$
 Z_{pi}\in\mathbb{S}^{d-1}.
-\]
+$$
 
 Longitudinal change is frequently summarized using Euclidean trajectory functionals, including:
 
-- Total path length \((L)\).
-- Net displacement \((D)\).
-- Tortuosity \((R=L/D)\).
+- Total path length $(L)$.
+- Net displacement $(D)$.
+- Tortuosity $(R=L/D)$.
 - Mean transition speed:
 
-\[
+$$
 \rho_{pi}
 =
 \frac{
@@ -74,7 +74,7 @@ Longitudinal change is frequently summarized using Euclidean trajectory function
 }{
 \Delta t^{\mathrm{obs}}_{pi}
 }.
-\]
+$$
 
 However, these quantities are not automatically comparable across measurement occasions. Their interpretation depends on the geometry of the embedding space, temporal parameterization, calibration stability, and the finite-sample structure of individual trajectories.
 
@@ -92,56 +92,56 @@ It considers:
 
 - Orthogonal transformations:
 
-\[
+$$
 Q\in O(d).
-\]
+$$
 
 - Similarity transformations:
 
-\[
+$$
 \mathcal{G}_{\mathrm{sim}}
 =
 \left\{cQ:c>0,\ Q\in O(d)\right\}.
-\]
+$$
 
 - Anisotropic transformations, represented through non-uniform scaling and coordinate transformations, such as:
 
-\[
+$$
 \Lambda Q,
 \qquad
 \kappa(\Lambda)>1.
-\]
+$$
 
 The framework examines how these transformations affect trajectory functionals and distinguishes changes in coordinate representation from changes in geometric structure.
 
 A central methodological adjustment is the use of bounded, scale-normalized straightness:
 
-\[
+$$
 S_{\mathrm{rect}}
 =
 \frac{D}{L}
 \in[0,1],
-\]
+$$
 
-for non-degenerate trajectories with \(L>0\).
+for non-degenerate trajectories with $L>0$.
 
 This complements the conventional tortuosity measure:
 
-\[
+$$
 R=\frac{L}{D},
-\]
+$$
 
-which is undefined when \(D=0\) and unbounded as displacement approaches zero.
+which is undefined when $D=0$ and unbounded as displacement approaches zero.
 
-The stationary trajectory case \((L=0)\) must be treated separately rather than evaluated through the undefined ratio \(0/0\).
+The stationary trajectory case $(L=0)$ must be treated separately rather than evaluated through the undefined ratio $0/0$.
 
 For normalized embeddings, the framework also considers geodesic functionals on the unit hypersphere:
 
-- Angular path length \((L_{\mathrm{ang}})\).
-- Angular net displacement \((D_{\mathrm{ang}})\).
-- Angular straightness \((S_{\mathrm{ang}})\).
+- Angular path length $(L_{\mathrm{ang}})$.
+- Angular net displacement $(D_{\mathrm{ang}})$.
+- Angular straightness $(S_{\mathrm{ang}})$.
 
-It further clarifies the geometric implications and limitations of \(\ell_2\) hyperspherical normalization, particularly its inability to remove arbitrary anisotropic distortions.
+It further clarifies the geometric implications and limitations of $\ell_2$ hyperspherical normalization, particularly its inability to remove arbitrary anisotropic distortions.
 
 ### 1.2 Temporal reparameterization and gauge freedom
 
@@ -149,23 +149,23 @@ Observed time and latent temporal progression need not represent the same parame
 
 The framework analyzes the relationship:
 
-\[
+$$
 \frac{\mathrm{d}Z}{\mathrm{d}t_{\mathrm{obs}}}
 =
 v_s\cdot\omega
 =
 \widetilde{v}_s\cdot\widetilde{\omega}.
-\]
+$$
 
-Under smooth increasing temporal reparameterizations \(h\in C^2\), this product is exactly invariant when the latent speed and temporal scaling are transformed consistently.
+Under smooth increasing temporal reparameterizations $h\in C^2$, this product is exactly invariant when the latent speed and temporal scaling are transformed consistently.
 
 However, not all derived temporal quantities retain this invariance.
 
 The framework distinguishes:
 
 - Quantities invariant under general smooth increasing reparameterizations.
-- Speed ratios such as \(\omega(t_1)/\omega(t_2)\).
-- Acceleration-related quantities such as \(\operatorname{sgn}(\dot{\omega})\), whose invariance is restricted to the affine subgroup under the specified formulation.
+- Speed ratios such as $\omega(t_1)/\omega(t_2)$.
+- Acceleration-related quantities such as $\operatorname{sgn}(\dot{\omega})$, whose invariance is restricted to the affine subgroup under the specified formulation.
 
 This distinction is essential when interpreting apparent changes in trajectory speed or acceleration across observation intervals.
 
@@ -173,11 +173,11 @@ This distinction is essential when interpreting apparent changes in trajectory s
 
 Longitudinal comparisons require an assessment of whether the representational instrument remains sufficiently stable across measurement waves.
 
-The framework considers contextualized fixed anchors \(A_w\) and combines complementary diagnostics.
+The framework considers contextualized fixed anchors $A_w$ and combines complementary diagnostics.
 
 **Relative Frobenius displacement:**
 
-\[
+$$
 \delta_A(w)
 =
 \frac{
@@ -185,23 +185,23 @@ The framework considers contextualized fixed anchors \(A_w\) and combines comple
 }{
 \lVert A_1\rVert_F
 }.
-\]
+$$
 
 This diagnostic evaluates displacement between anchor representations and is sensitive to changes such as inter-wave rotations and translations under the specified representation.
 
 **Intra-wave pairwise rank stability:**
 
-Kendall's \(\tau_B\) is used to examine the preservation of pairwise relationships among anchors within each wave.
+Kendall's $\tau_B$ is used to examine the preservation of pairwise relationships among anchors within each wave.
 
 **Anchor coverage:**
 
 The framework considers the full-rank coverage condition:
 
-\[
+$$
 K_A\geq d,
-\]
+$$
 
-where \(K_A\) represents the number of available anchors and \(d\) the embedding dimension.
+where $K_A$ represents the number of available anchors and $d$ the embedding dimension.
 
 These diagnostics address complementary aspects of calibration stability; no single index is assumed to establish complete measurement invariance.
 
@@ -209,11 +209,11 @@ These diagnostics address complementary aspects of calibration stability; no sin
 
 Individual longitudinal trajectories often contain relatively few observations.
 
-For a participant with \(n_p\) observations, the number of available transitions is:
+For a participant with $n_p$ observations, the number of available transitions is:
 
-\[
+$$
 n_p-1.
-\]
+$$
 
 The framework characterizes finite-sample combinatorial limitations for nonparametric within-person trend procedures, particularly:
 
@@ -222,15 +222,15 @@ The framework characterizes finite-sample combinatorial limitations for nonparam
 
 The analysis explicitly considers short trajectories, particularly those with:
 
-\[
+$$
 n_p\leq12.
-\]
+$$
 
 It also examines the negative lag-1 covariance induced by differencing observational errors.
 
-Under independent, identically distributed observational errors with covariance matrix \(\Sigma_{\epsilon}\):
+Under independent, identically distributed observational errors with covariance matrix $\Sigma_{\epsilon}$:
 
-\[
+$$
 \operatorname{Cov}
 \left(
 \Delta\epsilon_i,
@@ -238,7 +238,7 @@ Under independent, identically distributed observational errors with covariance 
 \right)
 =
 -\Sigma_{\epsilon}.
-\]
+$$
 
 This dependence structure is important because successive differences are not statistically independent, even when the original observational errors are independent.
 
@@ -333,7 +333,7 @@ The structure above describes the intended repository layout, including the READ
 
 | Component | Purpose |
 |---|---|
-| `src/metrics/` | Trajectory metrics, hyperspherical geodesics, \(Q_{pi}\), and anchor diagnostics. |
+| `src/metrics/` | Trajectory metrics, hyperspherical geodesics, $Q_{pi}$, and anchor diagnostics. |
 | `src/simulation/` | Baseline and closure-oriented ADEMP Monte Carlo experiments. |
 | `src/visualization/` | Reproducible generation of figures from simulation outputs. |
 | `src/formal_verification/` | Standalone Lean algebraic proofs. |
@@ -458,15 +458,15 @@ The standalone verification helper and the Mathlib project build are distinct pr
 
 The baseline simulation uses:
 
-\[
+$$
 N_{\mathrm{rep}}=200
-\]
+$$
 
 with:
 
-\[
+$$
 \mathrm{MASTER\_SEED}=20261203.
-\]
+$$
 
 Execute:
 
@@ -478,17 +478,17 @@ python src/simulation/ademp_simulation.py
 
 The closure simulation uses:
 
-\[
+$$
 N_{\mathrm{cal}}=5000,
 \qquad
 N_{\mathrm{val}}=2000
-\]
+$$
 
 with:
 
-\[
+$$
 \mathrm{MASTER\_SEED}=20261206.
-\]
+$$
 
 Execute:
 
@@ -573,7 +573,7 @@ The Monte Carlo simulations investigate behavior under explicitly specified synt
 
 ### 6.2 High-dimensional embedding structure
 
-High-dimensional cone anisotropy \((\mu\neq0)\) and empirical construct validity remain outside the current synthetic scope.
+High-dimensional cone anisotropy $(\mu\neq0)$ and empirical construct validity remain outside the current synthetic scope.
 
 The behavior of the proposed diagnostics under real encoder representations requires a separate empirical investigation.
 
