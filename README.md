@@ -1,4 +1,3 @@
-
 # Admissible Metrics and Longitudinal Invariance in Narrative Embedding Trajectories: A Measurement Framework
 
 ![Scientific visualization of longitudinal semantic trajectories, geometric transformations, and measurement invariance](figures/readme-cover.jpg)
@@ -62,15 +61,19 @@ Z_{pi}\in\mathbb{S}^{d-1}.
 
 Longitudinal change is frequently summarized using Euclidean trajectory functionals, including:
 
-- Total path length (\(L\)).
-- Net displacement (\(D\)).
-- Tortuosity (\(R=L/D\)).
+- Total path length \((L)\).
+- Net displacement \((D)\).
+- Tortuosity \((R=L/D)\).
 - Mean transition speed:
 
 \[
-\rho_{pi}=
-\frac{\|Z_{p,i+1}-Z_{pi}\|_2}
-{\Delta t^{\mathrm{obs}}_{pi}}.
+\rho_{pi}
+=
+\frac{
+\lVert Z_{p,i+1}-Z_{pi}\rVert_2
+}{
+\Delta t^{\mathrm{obs}}_{pi}
+}.
 \]
 
 However, these quantities are not automatically comparable across measurement occasions. Their interpretation depends on the geometry of the embedding space, temporal parameterization, calibration stability, and the finite-sample structure of individual trajectories.
@@ -98,7 +101,7 @@ Q\in O(d).
 \[
 \mathcal{G}_{\mathrm{sim}}
 =
-\{cQ:c>0,\ Q\in O(d)\}.
+\left\{cQ:c>0,\ Q\in O(d)\right\}.
 \]
 
 - Anisotropic transformations, represented through non-uniform scaling and coordinate transformations, such as:
@@ -114,7 +117,10 @@ The framework examines how these transformations affect trajectory functionals a
 A central methodological adjustment is the use of bounded, scale-normalized straightness:
 
 \[
-S_{\mathrm{rect}}=\frac{D}{L}\in[0,1],
+S_{\mathrm{rect}}
+=
+\frac{D}{L}
+\in[0,1],
 \]
 
 for non-degenerate trajectories with \(L>0\).
@@ -127,13 +133,13 @@ R=\frac{L}{D},
 
 which is undefined when \(D=0\) and unbounded as displacement approaches zero.
 
-The stationary trajectory case (\(L=0\)) must be treated separately rather than evaluated through the undefined ratio \(0/0\).
+The stationary trajectory case \((L=0)\) must be treated separately rather than evaluated through the undefined ratio \(0/0\).
 
 For normalized embeddings, the framework also considers geodesic functionals on the unit hypersphere:
 
-- Angular path length (\(L_{\mathrm{ang}}\)).
-- Angular net displacement (\(D_{\mathrm{ang}}\)).
-- Angular straightness (\(S_{\mathrm{ang}}\)).
+- Angular path length \((L_{\mathrm{ang}})\).
+- Angular net displacement \((D_{\mathrm{ang}})\).
+- Angular straightness \((S_{\mathrm{ang}})\).
 
 It further clarifies the geometric implications and limitations of \(\ell_2\) hyperspherical normalization, particularly its inability to remove arbitrary anisotropic distortions.
 
@@ -172,9 +178,13 @@ The framework considers contextualized fixed anchors \(A_w\) and combines comple
 **Relative Frobenius displacement:**
 
 \[
-\delta_A(w)=
-\frac{\|A_w-A_1\|_F}
-{\|A_1\|_F}.
+\delta_A(w)
+=
+\frac{
+\lVert A_w-A_1\rVert_F
+}{
+\lVert A_1\rVert_F
+}.
 \]
 
 This diagnostic evaluates displacement between anchor representations and is sensitive to changes such as inter-wave rotations and translations under the specified representation.
@@ -222,7 +232,10 @@ Under independent, identically distributed observational errors with covariance 
 
 \[
 \operatorname{Cov}
-(\Delta\epsilon_i,\Delta\epsilon_{i+1})
+\left(
+\Delta\epsilon_i,
+\Delta\epsilon_{i+1}
+\right)
 =
 -\Sigma_{\epsilon}.
 \]
@@ -452,7 +465,7 @@ N_{\mathrm{rep}}=200
 with:
 
 \[
-\text{MASTER\_SEED}=20261203.
+\mathrm{MASTER\_SEED}=20261203.
 \]
 
 Execute:
@@ -474,7 +487,7 @@ N_{\mathrm{val}}=2000
 with:
 
 \[
-\text{MASTER\_SEED}=20261206.
+\mathrm{MASTER\_SEED}=20261206.
 \]
 
 Execute:
@@ -560,7 +573,7 @@ The Monte Carlo simulations investigate behavior under explicitly specified synt
 
 ### 6.2 High-dimensional embedding structure
 
-High-dimensional cone anisotropy (\(\mu\neq0\)) and empirical construct validity remain outside the current synthetic scope.
+High-dimensional cone anisotropy \((\mu\neq0)\) and empirical construct validity remain outside the current synthetic scope.
 
 The behavior of the proposed diagnostics under real encoder representations requires a separate empirical investigation.
 
