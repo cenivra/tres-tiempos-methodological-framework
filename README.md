@@ -67,9 +67,9 @@ Longitudinal change is frequently summarized using Euclidean trajectory function
 - Mean transition speed:
 
 $$
-\rho_{pi}
-=
-\frac{
+\rho_{pi}$$
+
+$$\frac{
 \lVert Z_{p,i+1}-Z_{pi}\rVert_2
 }{
 \Delta t^{\mathrm{obs}}_{pi}
@@ -98,11 +98,7 @@ $$
 
 - Similarity transformations:
 
-$$
-\mathcal{G}_{\mathrm{sim}}
-=
-\left\{cQ:c>0,\ Q\in O(d)\right\}.
-$$
+$$\mathcal{G}_{\mathrm{sim}} = \left\lbrace cQ : c > 0,\ Q \in O(d) \right\rbrace.$$
 
 - Anisotropic transformations, represented through non-uniform scaling and coordinate transformations, such as:
 
@@ -116,12 +112,7 @@ The framework examines how these transformations affect trajectory functionals a
 
 A central methodological adjustment is the use of bounded, scale-normalized straightness:
 
-$$
-S_{\mathrm{rect}}
-=
-\frac{D}{L}
-\in[0,1],
-$$
+$$S_{\mathrm{rect}} = \frac{D}{L} \in [0, 1],$$
 
 for non-degenerate trajectories with $L>0$.
 
@@ -149,13 +140,7 @@ Observed time and latent temporal progression need not represent the same parame
 
 The framework analyzes the relationship:
 
-$$
-\frac{\mathrm{d}Z}{\mathrm{d}t_{\mathrm{obs}}}
-=
-v_s\cdot\omega
-=
-\widetilde{v}_s\cdot\widetilde{\omega}.
-$$
+$$\frac{\mathrm{d}Z}{\mathrm{d}t_{\mathrm{obs}}} = v_s \cdot \omega = \widetilde{v}_s \cdot \widetilde{\omega}.$$
 
 Under smooth increasing temporal reparameterizations $h\in C^2$, this product is exactly invariant when the latent speed and temporal scaling are transformed consistently.
 
@@ -165,7 +150,7 @@ The framework distinguishes:
 
 - Quantities invariant under general smooth increasing reparameterizations.
 - Speed ratios such as $\omega(t_1)/\omega(t_2)$.
-- Acceleration-related quantities such as $\operatorname{sgn}(\dot{\omega})$, whose invariance is restricted to the affine subgroup under the specified formulation.
+- Acceleration-related quantities such as $\mathrm{sgn}(\dot{\omega})$, whose invariance is restricted to the affine subgroup under the specified formulation.
 
 This distinction is essential when interpreting apparent changes in trajectory speed or acceleration across observation intervals.
 
@@ -177,15 +162,7 @@ The framework considers contextualized fixed anchors $A_w$ and combines compleme
 
 **Relative Frobenius displacement:**
 
-$$
-\delta_A(w)
-=
-\frac{
-\lVert A_w-A_1\rVert_F
-}{
-\lVert A_1\rVert_F
-}.
-$$
+$$\delta_A(w) = \frac{\lVert A_w - A_1 \rVert_F}{\lVert A_1 \rVert_F}.$$
 
 This diagnostic evaluates displacement between anchor representations and is sensitive to changes such as inter-wave rotations and translations under the specified representation.
 
@@ -230,15 +207,7 @@ It also examines the negative lag-1 covariance induced by differencing observati
 
 Under independent, identically distributed observational errors with covariance matrix $\Sigma_{\epsilon}$:
 
-$$
-\operatorname{Cov}
-\left(
-\Delta\epsilon_i,
-\Delta\epsilon_{i+1}
-\right)
-=
--\Sigma_{\epsilon}.
-$$
+$$\mathrm{Cov}\left(\Delta\epsilon_i, \Delta\epsilon_{i+1}\right) = -\Sigma_{\epsilon}.$$
 
 This dependence structure is important because successive differences are not statistically independent, even when the original observational errors are independent.
 
