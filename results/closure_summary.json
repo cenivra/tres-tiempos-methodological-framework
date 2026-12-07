@@ -1,0 +1,388 @@
+{
+  "master_seed": 20261206,
+  "scenario_3_closure": {
+    "d": 16,
+    "n_cal": 5000,
+    "n_val": 2000,
+    "sensitivity_sigmas": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "thresholds": {
+      "1e-05": {
+        "tau_15": 1.1634840118711088e-05,
+        "tau_20": 1.1298013461443212e-05
+      },
+      "0.0001": {
+        "tau_15": 0.00011584498111368732,
+        "tau_20": 0.00011344529148291365
+      },
+      "0.001": {
+        "tau_15": 0.001153856413356032,
+        "tau_20": 0.0011341382361226768
+      }
+    },
+    "K_A_20_spectral": {
+      "rank_min": 16,
+      "rank_max": 16,
+      "full_rank_prop": 1.0,
+      "sigma_max_median": 7.741930799582674,
+      "sigma_max_iqr": [
+        7.415826249563519,
+        8.094979463730764
+      ],
+      "sigma_min_median": 0.5706596033219051,
+      "sigma_min_iqr": [
+        0.4338373262436051,
+        0.7187760846968909
+      ],
+      "kappa_2_median": 13.575680724395436,
+      "kappa_2_iqr": [
+        10.793293378942206,
+        17.88863292977848
+      ],
+      "kappa_2_p05_p95": [
+        8.235653431706954,
+        28.903148146048807
+      ]
+    },
+    "K_A_15_adversarial_tau_B_median": 0.9999999999999998,
+    "K_A_15_orthogonal_trajectory_change_min": 1.9999999999999993,
+    "summary": [
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1634840118711088e-05,
+        "K_A": 15,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 25,
+        "detection_rate": 0.0125,
+        "mcse": 0.002484325864293974,
+        "wilson_low": 0.008481081388571086,
+        "wilson_high": 0.018388039710650523,
+        "delta_A_median": 1.0010034066844042e-05,
+        "delta_A_p05": 9.012583871622006e-06,
+        "delta_A_p95": 1.110758200355156e-05
+      },
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1634840118711088e-05,
+        "K_A": 15,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "mcse": 0.0,
+        "wilson_low": 1.0842021724855044e-19,
+        "wilson_high": 0.001917047281252934,
+        "delta_A_median": 2.298355278438985e-16,
+        "delta_A_p05": 1.8195586867881505e-16,
+        "delta_A_p95": 2.9839093554782473e-16
+      },
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1298013461443212e-05,
+        "K_A": 20,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 30,
+        "detection_rate": 0.015,
+        "mcse": 0.0027179955849853765,
+        "wilson_low": 0.010527098037106688,
+        "wilson_high": 0.021332437825708653,
+        "delta_A_median": 9.971368128768092e-06,
+        "delta_A_p05": 9.115774157237876e-06,
+        "delta_A_p95": 1.0958311203644622e-05
+      },
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1298013461443212e-05,
+        "K_A": 20,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 0.4936437686918309,
+        "delta_A_p05": 0.36645600719846516,
+        "delta_A_p95": 0.6191692954056546
+      },
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1298013461443212e-05,
+        "K_A": 20,
+        "condition": "Rotation_O16",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.412423230752812,
+        "delta_A_p05": 1.3119279274693723,
+        "delta_A_p95": 1.5108134171467489
+      },
+      {
+        "sigma_null": 1e-05,
+        "threshold_tau": 1.1298013461443212e-05,
+        "K_A": 20,
+        "condition": "Similarity_1.5Q",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.8006690629364235,
+        "delta_A_p05": 1.6827751900124315,
+        "delta_A_p95": 1.9167252730151934
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011584498111368732,
+        "K_A": 15,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 26,
+        "detection_rate": 0.013,
+        "mcse": 0.0025328837320335094,
+        "wilson_low": 0.008886895534737305,
+        "wilson_high": 0.01898030851720305,
+        "delta_A_median": 0.0001002255661818036,
+        "delta_A_p05": 8.953807499915124e-05,
+        "delta_A_p95": 0.00011116634102893239
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011584498111368732,
+        "K_A": 15,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "mcse": 0.0,
+        "wilson_low": 1.0842021724855044e-19,
+        "wilson_high": 0.001917047281252934,
+        "delta_A_median": 2.298355278438985e-16,
+        "delta_A_p05": 1.8195586867881505e-16,
+        "delta_A_p95": 2.9839093554782473e-16
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011344529148291365,
+        "K_A": 20,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 24,
+        "detection_rate": 0.012,
+        "mcse": 0.002434748446965312,
+        "wilson_low": 0.008077154276022635,
+        "wilson_high": 0.017793883870480226,
+        "delta_A_median": 9.975005649860331e-05,
+        "delta_A_p05": 9.102466973036198e-05,
+        "delta_A_p95": 0.00010929706038173776
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011344529148291365,
+        "K_A": 20,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 0.4936437686918309,
+        "delta_A_p05": 0.36645600719846516,
+        "delta_A_p95": 0.6191692954056546
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011344529148291365,
+        "K_A": 20,
+        "condition": "Rotation_O16",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.412423230752812,
+        "delta_A_p05": 1.3119279274693723,
+        "delta_A_p95": 1.5108134171467489
+      },
+      {
+        "sigma_null": 0.0001,
+        "threshold_tau": 0.00011344529148291365,
+        "K_A": 20,
+        "condition": "Similarity_1.5Q",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.8006690629364235,
+        "delta_A_p05": 1.6827751900124315,
+        "delta_A_p95": 1.9167252730151934
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.001153856413356032,
+        "K_A": 15,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 37,
+        "detection_rate": 0.0185,
+        "mcse": 0.003013117156700018,
+        "wilson_low": 0.013451349814109871,
+        "wilson_high": 0.025394766717736703,
+        "delta_A_median": 0.0010022751627984934,
+        "delta_A_p05": 0.0008977229212172664,
+        "delta_A_p95": 0.0011100829399147132
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.001153856413356032,
+        "K_A": 15,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "mcse": 0.0,
+        "wilson_low": 1.0842021724855044e-19,
+        "wilson_high": 0.001917047281252934,
+        "delta_A_median": 2.298355278438985e-16,
+        "delta_A_p05": 1.8195586867881505e-16,
+        "delta_A_p95": 2.9839093554782473e-16
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.0011341382361226768,
+        "K_A": 20,
+        "condition": "H0_no_drift",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 22,
+        "detection_rate": 0.011,
+        "mcse": 0.002332273568859365,
+        "wilson_low": 0.007275425411318251,
+        "wilson_high": 0.016599446829747115,
+        "delta_A_median": 0.0009986111995329717,
+        "delta_A_p05": 0.0009130099730176858,
+        "delta_A_p95": 0.0010984509511396206
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.0011341382361226768,
+        "K_A": 20,
+        "condition": "Q_adversarial",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 0.4936437686918309,
+        "delta_A_p05": 0.36645600719846516,
+        "delta_A_p95": 0.6191692954056546
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.0011341382361226768,
+        "K_A": 20,
+        "condition": "Rotation_O16",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.412423230752812,
+        "delta_A_p05": 1.3119279274693723,
+        "delta_A_p95": 1.5108134171467489
+      },
+      {
+        "sigma_null": 0.001,
+        "threshold_tau": 0.0011341382361226768,
+        "K_A": 20,
+        "condition": "Similarity_1.5Q",
+        "n_cal": 5000,
+        "n_val": 2000,
+        "detections": 2000,
+        "detection_rate": 1.0,
+        "mcse": 0.0,
+        "wilson_low": 0.9980829527187469,
+        "wilson_high": 0.9999999999999998,
+        "delta_A_median": 1.8006690629364235,
+        "delta_A_p05": 1.6827751900124315,
+        "delta_A_p95": 1.9167252730151934
+      }
+    ]
+  },
+  "scenario_4_closure": {
+    "d": 16,
+    "alpha": 0.05,
+    "n_cal": 5000,
+    "n_val": 2000,
+    "np_grid": [
+      5,
+      8,
+      12,
+      20,
+      50
+    ],
+    "calibration": {
+      "5": {
+        "spearman_q95": 1.0,
+        "spearman_p99": 1.0,
+        "cs_q95": 1.0,
+        "cs_max_theoretical": 1.0
+      },
+      "8": {
+        "spearman_q95": 0.8214285714285714,
+        "spearman_p99": 0.9285714285714286,
+        "cs_q95": 1.5,
+        "cs_max_theoretical": 1.5
+      },
+      "12": {
+        "spearman_q95": 0.6818181818181818,
+        "spearman_p99": 0.8,
+        "cs_q95": 2.5,
+        "cs_max_theoretical": 2.5
+      },
+      "20": {
+        "spearman_q95": 0.5403508771929825,
+        "spearman_p99": 0.6614035087719298,
+        "cs_q95": 3.5,
+        "cs_max_theoretical": 4.5
+      },
+      "50": {
+        "spearman_q95": 0.3338877551020409,
+        "spearman_p99": 0.4275653061224493,
+        "cs_q95": 5.0,
+        "cs_max_theoretical": 12.0
+      }
+    }
+  }
+}

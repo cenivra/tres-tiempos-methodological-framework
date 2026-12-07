@@ -1,0 +1,16 @@
+scenario,condition,metric,mean,mc_se,mc_ci_low,mc_ci_high,p025,p975,n_nan
+Scenario 3 (Drift vs. genuine change),"No drift, static state",Direct anchor displacement,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 3 (Drift vs. genuine change),"No drift, static state",Pairwise anchor correlation tau_B,0.9999999999999999,7.870162355242804e-18,0.9999999999999999,0.9999999999999999,0.9999999999999998,0.9999999999999998,0
+Scenario 3 (Drift vs. genuine change),"No drift, static state",Observed displacement ||Z_2 - Z_1||,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 3 (Drift vs. genuine change),"No drift, genuine change (specificity)",Direct anchor displacement,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 3 (Drift vs. genuine change),"No drift, genuine change (specificity)",Pairwise anchor correlation tau_B,0.9999999999999999,7.870162355242804e-18,0.9999999999999999,0.9999999999999999,0.9999999999999998,0.9999999999999998,0
+Scenario 3 (Drift vs. genuine change),"No drift, genuine change (specificity)",Observed displacement ||Z_2 - Z_1||,1.4859101383809739,0.018041601634852737,1.4505485991766625,1.5212716775852853,0.9636867131914051,2.011624706850663,0
+Scenario 3 (Drift vs. genuine change),Orthogonal drift Q_w (inter-wave isometry),Direct anchor displacement,1.416626622079647,0.004898513259030876,1.4070255360919466,1.4262277080673476,1.276574392207517,1.5478486646962748,0
+Scenario 3 (Drift vs. genuine change),Orthogonal drift Q_w (inter-wave isometry),Pairwise anchor correlation tau_B,0.9999999999999999,7.870162355242804e-18,0.9999999999999999,0.9999999999999999,0.9999999999999998,0.9999999999999998,0
+Scenario 3 (Drift vs. genuine change),Orthogonal drift Q_w (inter-wave isometry),Observed displacement ||Z_2 - Z_1||,5.5615645838941035,0.08463977745829053,5.395670620075854,5.727458547712353,3.561060356460224,8.260830677255813,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.15,Direct anchor displacement,0.15121612570924214,0.0006668566035483247,0.14990908676628742,0.15252316465219687,0.1345639440824174,0.17000123096788136,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.15,Pairwise anchor correlation tau_B,0.8744120879120879,0.0017535347515520458,0.8709751597990459,0.8778490160251299,0.821584249084249,0.9120879120879121,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.15,Observed displacement ||Z_2 - Z_1||,0.595930810105697,0.01064324899262003,0.5750700420801618,0.6167915781312323,0.3488344356373678,0.9250369943719752,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.40,Direct anchor displacement,0.40008226491990856,0.0016836215441327729,0.39678236669340833,0.4033821631464088,0.35862497291754664,0.447404394442162,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.40,Pairwise anchor correlation tau_B,0.7089615384615384,0.003493134379979598,0.7021149950767784,0.7158080818462984,0.6037545787545787,0.7942399267399266,0
+Scenario 3 (Drift vs. genuine change),Calibration drift delta=0.40,Observed displacement ||Z_2 - Z_1||,1.5773331200849194,0.028868924703930744,1.5207500276652153,1.6339162125046236,0.9410120254074386,2.403864750099686,0

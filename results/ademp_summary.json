@@ -1,0 +1,17 @@
+{
+  "master_seed": 20261203,
+  "replicates_per_cell": 200,
+  "total_time_sec": 276.332,
+  "environment": {
+    "python": "3.13.17",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3"
+  },
+  "total_nans": {
+    "scenario_1": 0,
+    "scenario_2": 0,
+    "scenario_3": 0,
+    "scenario_4": 0
+  }
+}

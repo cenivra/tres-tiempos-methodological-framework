@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or methodological framework, please cite it using the metadata below."
+title: "Admissible metrics and longitudinal invariance in narrative embedding trajectories: A computational and methodological framework"
+type: software
+authors:
+  - family-names: "Gutiérrez Castro"
+    given-names: "Lauro"
+    affiliation: "Under The Tree, A.C., Jalisco, Mexico"
+    email: "saraqael_sefer@hotmail.com"
+    orcid: "https://orcid.org/0009-0005-5207-9448"
+repository-code: "https://github.com/cenivra/tres-tiempos-methodological-framework"
+license: MIT
+keywords:
+  - representational theory of measurement
+  - longitudinal invariance
+  - narrative embeddings
+  - trajectory metrics
+  - gauge freedom
+  - ADEMP simulation
+  - Lean 4

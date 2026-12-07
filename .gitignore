@@ -1,0 +1,58 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary, log, and OS / IDE files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Credentials, secrets, and local environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Heavy model checkpoints or raw personal/clinical data (must never be committed)
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.sqlite
+*.db
+data/raw/
+data/clinical/
+
+# Lean 4 / Lake local build caches and machine-specific overrides
+.lake/
+packages.local.json
+
+# External / non-GitHub preparation materials (OSF, Zenodo, manuscripts, local migration logs)
+OSF_PREPRINT_PREPARATION/
+ZENODO_METADATA_DRAFT.md
+LICENSE_PENDING
+MIGRATION_NAME_MAPPING.md
+MIGRATION_SOURCE_SHA256.txt
+PUBLICATION_READINESS_REPORT.md
+INVENTARIO_PRECOMMIT_GITHUB.md
+REVISION_PRECOMMIT_GITHUB.md
+FIRST_COMMIT_REPORT.md
+
+# Historical / inactive Spanish conceptual diagrams (excluded from English BRM release)
+figures/methodology/
+figures/previews/diag*.png

@@ -1,0 +1,49 @@
+scenario,condition,metric,mean,mc_se,mc_ci_low,mc_ci_high,p025,p975,n_nan
+Scenario 1 (Group G),Orthogonal O(d),Length L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Displacement D (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Straightness S=D/L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Mean speed rho_bar (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Directional cosine (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Step rank order ||Delta Z|| (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Local ratio (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Orthogonal O(d),Step-diff sign reversal,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Length L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Displacement D (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Straightness S=D/L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Mean speed rho_bar (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Directional cosine (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Step rank order ||Delta Z|| (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Local ratio (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Global similarity cQ (c=2.5),Step-diff sign reversal,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Length L (cohort tau_B),0.4912948717948718,0.0061043595412648075,0.47933032709399276,0.5032594164957508,0.32814102564102565,0.6464102564102565,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Displacement D (cohort tau_B),0.585602564102564,0.005067762520988164,0.5756697495614271,0.5955353786437008,0.4282051282051282,0.7205769230769231,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Straightness S=D/L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Mean speed rho_bar (cohort tau_B),0.5109102564102563,0.005839646651353452,0.4994645489736036,0.5223559638469091,0.33589743589743587,0.656474358974359,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Directional cosine (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Step rank order ||Delta Z|| (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Local ratio (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q,Step-diff sign reversal,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Length L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Displacement D (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Straightness S=D/L (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Mean speed rho_bar (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Directional cosine (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Step rank order ||Delta Z|| (within tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Local ratio (cohort tau_B),1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 1 (Group G),Cohort similarity c_p Q + L2 Norm (S^{d-1}),Step-diff sign reversal,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Length L (cohort tau_B),0.4690128205128205,0.006377050381114555,0.456513801765836,0.481511839259805,0.29224358974358977,0.615448717948718,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Displacement D (cohort tau_B),0.504025641025641,0.004908228464143307,0.4944055132359201,0.5136457688153618,0.34865384615384615,0.6256410256410256,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Straightness S=D/L (cohort tau_B),0.5612435897435897,0.004254536773928298,0.5529046976666903,0.5695824818204891,0.43583333333333335,0.6718589743589743,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Mean speed rho_bar (cohort tau_B),0.4765384615384615,0.005829617110604804,0.4651124120016761,0.48796451107524696,0.31525641025641027,0.6282051282051282,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Directional cosine (within tau_B),0.5896517857142857,0.002332697313324035,0.5850796989801705,0.5942238724484008,0.5231250000000001,0.6465178571428571,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Step rank order ||Delta Z|| (within tau_B),0.596,0.0020687316325838597,0.5919452860001356,0.6000547139998643,0.5359375,0.6527777777777778,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Local ratio (cohort tau_B),0.5660256410256409,0.004797952165866413,0.5566216547805427,0.5754296272707391,0.42801282051282047,0.6897435897435897,0
+Scenario 1 (Group G),Pure diagonal G_diag (kappa=10),Step-diff sign reversal,0.20271875,0.0016048454792436384,0.19957325286068248,0.20586424713931753,0.162421875,0.25320312500000003,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Length L (cohort tau_B),0.8686794871794874,0.0036610473888729375,0.8615038342972965,0.8758551400616783,0.7589743589743589,0.9487179487179487,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Displacement D (cohort tau_B),0.8228846153846154,0.0028012329952122896,0.8173941987139993,0.8283750320552316,0.743525641025641,0.8871794871794871,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Straightness S=D/L (cohort tau_B),0.7926153846153846,0.0037809863776752336,0.7852046513151412,0.800026117915628,0.6715384615384615,0.8795512820512821,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Mean speed rho_bar (cohort tau_B),0.875423076923077,0.0035499142168755374,0.8684652450580009,0.882380908788153,0.7691666666666667,0.9462179487179487,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Directional cosine (within tau_B),0.7749821428571428,0.0026289977664451796,0.7698293072349103,0.7801349784793754,0.7053125,0.8358035714285714,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Step rank order ||Delta Z|| (within tau_B),0.7856180555555556,0.00282391022165953,0.780083191521103,0.7911529195900083,0.6928819444444444,0.8556250000000002,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Local ratio (cohort tau_B),0.7833461538461538,0.003744435001556628,0.7760070612431028,0.7906852464492048,0.6435897435897436,0.8616025641025642,0
+Scenario 1 (Group G),Anisotropic linear DQ (kappa=10),Step-diff sign reversal,0.105140625,0.0017264627513592728,0.10175675800733583,0.10852449199266417,0.06875,0.159375,0

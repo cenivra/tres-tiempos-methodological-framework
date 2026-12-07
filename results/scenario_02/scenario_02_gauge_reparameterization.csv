@@ -1,0 +1,10 @@
+scenario,condition,metric,mean,mc_se,mc_ci_low,mc_ci_high,p025,p975,n_nan
+Scenario 2 (Discrete gauge),Affine h(s)=2s+1 (h''=0),Relative error ratio omega_hat(t_n)/omega_hat(t_1),6.733894330971862e-16,2.8131656483507017e-16,1.2200896602044875e-16,1.2247699001739237e-15,0.0,2.9904887259540216e-15,0
+Scenario 2 (Discrete gauge),Affine h(s)=2s+1 (h''=0),Discrete acceleration sign reversal rate,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 2 (Discrete gauge),Affine h(s)=2s+1 (h''=0),Max error discrete product v_s * omega,2.486899575160351e-16,2.650551037122592e-17,1.9673915718843228e-16,3.006407578436379e-16,0.0,8.881784197001252e-16,0
+Scenario 2 (Discrete gauge),Concave h(s)=log(1+2s) (h''<0),Relative error ratio omega_hat(t_n)/omega_hat(t_1),0.8952072632026407,0.0029470407284802706,0.8894310633748194,0.900983463030462,0.7952644252441553,0.9445346409724905,0
+Scenario 2 (Discrete gauge),Concave h(s)=log(1+2s) (h''<0),Discrete acceleration sign reversal rate,1.0,0.0,1.0,1.0,1.0,1.0,0
+Scenario 2 (Discrete gauge),Concave h(s)=log(1+2s) (h''<0),Max error discrete product v_s * omega,1.5276668818842154e-15,2.8877623719709045e-16,9.616654569779182e-16,2.0936683067905126e-15,8.881784197001252e-16,1.7763568394002505e-15,0
+Scenario 2 (Discrete gauge),Convex h(s)=0.5*s^2 (h''>0),Relative error ratio omega_hat(t_n)/omega_hat(t_1),13.592267473365924,0.4851761258483934,12.641322266703073,14.543212680028775,4.084703887904468,30.89818813069155,0
+Scenario 2 (Discrete gauge),Convex h(s)=0.5*s^2 (h''>0),Discrete acceleration sign reversal rate,0.0,0.0,0.0,0.0,0.0,0.0,0
+Scenario 2 (Discrete gauge),Convex h(s)=0.5*s^2 (h''>0),Max error discrete product v_s * omega,1.6142642778049775e-15,2.916198791250466e-16,1.0426893147198863e-15,2.1858392408900688e-15,8.881784197001252e-16,3.641531520770534e-15,0
