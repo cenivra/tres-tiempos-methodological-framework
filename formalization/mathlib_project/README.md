@@ -1,5 +1,7 @@
 # Lean 4 + Mathlib (`v4.28.0`) Formalization — Tres Tiempos
 
+![Lean 4 and Mathlib formalization](figures/lean-formalization-cover.jpg)
+
 <p align="center">
   <strong>Formal verification of geometric, temporal, and inferential properties of the Tres Tiempos methodological framework.</strong>
 </p>
